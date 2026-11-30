@@ -9,6 +9,7 @@ group:
       nextcloud/android@master
       nextcloud/talk-android@master
       nextcloud/notes-android@main
+      nextcloud/photos-android@main
     files:
       - source: config/workflows/
         dest: .github/workflows/
