@@ -73,6 +73,7 @@ jobs:
 
       - name: Upload APK
         id: upload-apk
+        if: ${{ steps.check-secrets.outputs.ok == 'true' }}
         uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
         with:
           path: app/build/outputs/apk/qa/debug/*qa-debug*.apk
@@ -89,6 +90,7 @@ jobs:
 
       - name: Upload QR
         id: upload-qr
+        if: ${{ steps.check-secrets.outputs.ok == 'true' }}
         uses: actions/upload-artifact@bbbca2ddaa5d8feaa63e36b76fdaad77386f024f
         with:
           path: qr.png
